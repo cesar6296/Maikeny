@@ -225,8 +225,10 @@ export function renderPage(routeId) {
                   ${NOTES.map(n => `
                     <div class="note" data-i="${n.i}">
                       <span>${n.tag}</span>
-                      <h4>${n.title}</h4>
-                      <p>${n.desc}</p>
+                      <div>
+                        <h4>${n.title}</h4>
+                        <p>${n.desc}</p>
+                      </div>
                     </div>
                   `).join('')}
                 </div>
