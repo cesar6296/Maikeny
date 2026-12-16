@@ -12,7 +12,18 @@ export function getCurrentPath() {
 }
 
 export function resolveRoute(path) {
-  return ROUTES.find(r => r.path === path) || ROUTES[0];
+  if (!path || path === '/' || path === '/index.html') {
+    return ROUTES[0];
+  }
+  return (
+    ROUTES.find(r => r.path === path) || {
+      path,
+      id: '404',
+      label: '404',
+      title: '404 · Página no encontrada | Maikeny',
+      nav: false
+    }
+  );
 }
 
 export function createRouter(onRouteChange) {
@@ -27,6 +38,7 @@ export function createRouter(onRouteChange) {
     }
     document.title = route.title;
     document.body.classList.toggle('inner-page', route.id !== 'inicio');
+    document.body.classList.toggle('is-404', route.id === '404');
 
     document.querySelectorAll('#links a[data-link]').forEach(a => {
       a.classList.toggle('on', a.dataset.link === route.path);

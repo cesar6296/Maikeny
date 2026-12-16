@@ -2740,3 +2740,69 @@ footer.site .f-desc {
   text-align: justify;
   text-justify: inter-word;
 }
+
+/* ====== 404 PAGE (NO HEADER / NO FOOTER) ====== */
+body.is-404 nav.top,
+body.is-404 footer.site,
+body.is-404 .cookie-banner {
+  display: none !important;
+}
+
+.not-found {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    radial-gradient(700px 450px at 80% 15%, var(--pink) 0%, transparent 65%),
+    radial-gradient(600px 400px at 15% 85%, #ffd9e8 0%, transparent 65%),
+    var(--blush);
+  text-align: center;
+}
+
+.nf-card {
+  max-width: 480px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(102, 0, 42, 0.1);
+  border-radius: 32px;
+  padding: clamp(32px, 6vw, 54px) clamp(24px, 5vw, 44px);
+  box-shadow: 0 35px 70px -35px rgba(102, 0, 42, 0.28);
+}
+
+.nf-logo {
+  height: 28px;
+  width: auto;
+  margin: 0 auto 24px;
+}
+
+.nf-code {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(4.2rem, 14vw, 6.2rem);
+  line-height: 1;
+  font-weight: 600;
+  color: var(--rose-d);
+  margin-bottom: 10px;
+}
+
+.nf-card h1 {
+  font-size: clamp(1.65rem, 5vw, 2.25rem);
+  margin-bottom: 14px;
+  color: var(--wine);
+}
+
+.nf-card h1 em {
+  color: var(--rose-d);
+  font-style: italic;
+}
+
+.nf-card p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #5a2a3c;
+  margin-bottom: 28px;
+}

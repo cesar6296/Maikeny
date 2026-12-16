@@ -344,6 +344,19 @@ export function renderPage(routeId) {
         </section>
       `;
 
+    case '404':
+      return `
+        <section class="not-found page-view" aria-label="Página no encontrada">
+          <div class="nf-card">
+            <img class="nf-logo" src="assets/logo-wordmark.png" alt="Maikeny">
+            <span class="nf-code">404</span>
+            <h1>Esta página no <em>existe</em></h1>
+            <p>Parece que la ruta que buscas no se encuentra disponible o cambió de lugar. Vuelve al inicio para seguir explorando Maikeny.</p>
+            <a class="btn btn-primary" href="/inicio" data-link="/inicio">Ir al inicio</a>
+          </div>
+        </section>
+      `;
+
     default:
       return '';
   }
