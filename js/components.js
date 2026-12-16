@@ -31,10 +31,25 @@ export function renderFooter() {
   return `
     <footer class="site">
       <div class="wrap">
-        <img class="lg" src="assets/logo-wordmark-light.png" alt="Maikeny">
-        <p class="sl">El lado fresco de sentirte dulce</p>
-        <nav aria-label="Navegación principal">${navLinks}</nav>
-        <nav class="legal-nav" aria-label="Información legal">${legalLinks}</nav>
+        <div class="f-grid">
+          <div class="f-brand">
+            <img class="lg" src="assets/logo-wordmark-light.png" alt="Maikeny">
+            <p class="sl">El lado fresco de sentirte dulce</p>
+            <p class="f-desc">Perfumería Fruits &amp; Floral de 100 ml creada en Culiacán, Sinaloa. Fresca, luminosa y equilibrada para acompañarte todos los días.</p>
+          </div>
+          <div class="f-col">
+            <h4>Explorar</h4>
+            <nav aria-label="Navegación principal">${navLinks}</nav>
+          </div>
+          <div class="f-col">
+            <h4>Legal y contacto</h4>
+            <nav class="legal-nav" aria-label="Información legal">${legalLinks}</nav>
+            <div class="f-contact">
+              <a href="mailto:aleja.za07@gmail.com">aleja.za07@gmail.com</a>
+              <span>Culiacán, Sinaloa, México</span>
+            </div>
+          </div>
+        </div>
         <p class="cp">© ${new Date().getFullYear()} Maikeny. Todos los derechos reservados.</p>
       </div>
     </footer>
@@ -98,11 +113,32 @@ export function renderPage(routeId) {
               </div>
 
               <div class="pyr rv">
-                <svg id="pyr" viewBox="0 0 320 280" aria-label="Pirámide olfativa interactiva">
-                  <polygon data-i="0" points="160,18 96,102 224,102" fill="#f08fa8" />
-                  <polygon data-i="1" points="92,108 48,186 272,186 228,108" fill="#fdcfe1" />
-                  <polygon data-i="2" points="44,192 10,264 310,264 276,192" fill="#66002a" />
-                </svg>
+                <div class="pyr-vis">
+                  <span class="pyr-cap">Pirámide Olfativa</span>
+                  <svg id="pyr" viewBox="0 0 320 270" aria-label="Pirámide olfativa interactiva">
+                    <defs>
+                      <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#f59eb6"/>
+                        <stop offset="100%" stop-color="#d5486a"/>
+                      </linearGradient>
+                      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#f8b9cb"/>
+                        <stop offset="100%" stop-color="#e77392"/>
+                      </linearGradient>
+                      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#8c1545"/>
+                        <stop offset="100%" stop-color="#560023"/>
+                      </linearGradient>
+                    </defs>
+                    <polygon data-i="0" points="160,12 94,96 226,96" fill="url(#g0)" />
+                    <polygon data-i="1" points="88,104 44,180 276,180 232,104" fill="url(#g1)" />
+                    <polygon data-i="2" points="38,188 4,258 316,258 282,188" fill="url(#g2)" />
+                    <text x="160" y="68" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2.5">SALIDA</text>
+                    <text x="160" y="148" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2.5">CORAZÓN</text>
+                    <text x="160" y="229" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2.5">FONDO</text>
+                  </svg>
+                  <p class="pyr-hint">Toca o pasa el cursor por cada nivel</p>
+                </div>
                 <div class="notes">
                   ${NOTES.map(n => `
                     <div class="note" data-i="${n.i}">

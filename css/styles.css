@@ -2372,3 +2372,113 @@ footer.site .legal-nav a:hover {
     gap: 28px;
   }
 }
+
+/* ====== PYRAMID & LUXURY FOOTER POLISH ====== */
+.pyr-vis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.pyr-cap {
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--rose-d);
+}
+
+.pyr-hint {
+  font-size: 0.78rem;
+  color: #8a5669;
+  margin: 0;
+}
+
+.note {
+  align-items: center;
+}
+
+footer.site {
+  text-align: left;
+  padding: 72px 0 32px;
+}
+
+footer.site .f-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr;
+  gap: 48px;
+  padding-bottom: 44px;
+}
+
+footer.site .f-brand img.lg {
+  margin: 0 0 14px;
+  height: 54px;
+}
+
+footer.site .f-brand .sl {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+}
+
+footer.site .f-desc {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: #e4b8c9;
+  max-width: 360px;
+}
+
+footer.site .f-col h4 {
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+footer.site .f-col nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-weight: 500;
+}
+
+footer.site .legal-nav {
+  justify-content: flex-start;
+  margin-top: 0;
+  opacity: 1;
+}
+
+footer.site .f-contact {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(253, 207, 225, 0.14);
+  display: grid;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: #e4b8c9;
+}
+
+footer.site .f-contact a {
+  color: var(--pink);
+  text-decoration: underline;
+}
+
+footer.site .cp {
+  text-align: center;
+  margin-top: 8px;
+}
+
+@media (max-width: 860px) {
+  footer.site .f-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

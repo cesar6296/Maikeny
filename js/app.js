@@ -40,8 +40,9 @@ function initPyramid() {
   function setNote(i) {
     notes.forEach((n, k) => n.classList.toggle('on', k == i));
     polys.forEach((pl, k) => {
-      pl.style.opacity = k == i ? 1 : 0.35;
+      pl.style.opacity = k == i ? 1 : 0.55;
       pl.style.transform = k == i ? 'scale(1.04)' : 'scale(1)';
+      pl.style.filter = k == i ? 'drop-shadow(0 10px 18px rgba(102, 0, 42, 0.22))' : 'none';
     });
   }
 
