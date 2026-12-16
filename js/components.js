@@ -325,19 +325,40 @@ export function renderPage(routeId) {
 
     case 'contacto':
       return `
-        <section class="legal-page pad page-view" id="contacto">
+        <section class="contact-page pad page-view" id="contacto">
           <div class="wrap">
             <span class="eyebrow">Contacto</span>
             <h1>Hablemos</h1>
-            <p>¿Tienes dudas sobre Maikeny o quieres ponerte en contacto con nosotros? Escríbenos aquí o directamente a <a href="mailto:aleja.za07@gmail.com" style="color:var(--wine);font-weight:600;text-decoration:underline">aleja.za07@gmail.com</a>.</p>
-            <form id="contactForm" class="contact-form" novalidate>
-              <label>Nombre<input name="name" id="cName" type="text" required placeholder="Tu nombre"></label>
-              <label>Correo o WhatsApp<input name="contact" id="cContact" type="text" required placeholder="tu@correo.com o 667 000 0000"></label>
-              <label>Mensaje<textarea name="message" id="cMsg" rows="4" required placeholder="¿En qué podemos ayudarte?"></textarea></label>
-              <button class="btn primary" id="contactBtn" type="submit">Enviar mensaje</button>
-              <p id="contactOk" hidden style="color:var(--wine);font-weight:500;margin-top:10px">¡Gracias! Tu mensaje fue enviado a nuestro correo.</p>
-              <p id="contactErr" hidden style="color:#d5486a;font-weight:500;margin-top:10px">Por favor completa todos los campos.</p>
-            </form>
+            <div class="contact-grid">
+              <div class="contact-info rv">
+                <h3>Estamos para escucharte</h3>
+                <p>¿Tienes alguna pregunta sobre Maikeny, su aroma o nuestra historia? Escríbenos y con gusto te responderemos.</p>
+                <div class="contact-meta">
+                  <div>
+                    <strong>Correo electrónico</strong>
+                    <a href="mailto:aleja.za07@gmail.com">aleja.za07@gmail.com</a>
+                  </div>
+                  <div>
+                    <strong>Origen</strong>
+                    <span>Culiacán, Sinaloa, México</span>
+                  </div>
+                  <div>
+                    <strong>Esencia</strong>
+                    <span>Fruits &amp; Floral · 100 ml</span>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-card rv" style="--d:.12s">
+                <form id="contactForm" class="contact-form" novalidate>
+                  <label>Nombre<input name="name" id="cName" type="text" required placeholder="Tu nombre"></label>
+                  <label>Correo o WhatsApp<input name="contact" id="cContact" type="text" required placeholder="tu@correo.com o 667 000 0000"></label>
+                  <label>Mensaje<textarea name="message" id="cMsg" rows="4" required placeholder="¿En qué podemos ayudarte?"></textarea></label>
+                  <button class="btn primary" id="contactBtn" type="submit">Enviar mensaje</button>
+                  <p id="contactOk" hidden style="color:var(--wine);font-weight:500;margin-top:10px">¡Gracias! Tu mensaje fue enviado a nuestro correo.</p>
+                  <p id="contactErr" hidden style="color:#d5486a;font-weight:500;margin-top:10px">Por favor completa todos los campos.</p>
+                </form>
+              </div>
+            </div>
           </div>
         </section>
       `;
