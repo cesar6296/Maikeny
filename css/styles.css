@@ -1178,12 +1178,14 @@
     }
 
     .seven .l span {
-      font-size: clamp(.5rem, .95vw, .68rem);
-      letter-spacing: .06em;
+      font-size: clamp(.42rem, .72vw, .56rem);
+      letter-spacing: .02em;
       text-transform: uppercase;
       font-weight: 600;
       color: var(--rose-d);
-      margin-top: 8px
+      margin-top: 8px;
+      padding: 0 4px;
+      text-align: center
     }
 
     .seven .l:hover {
