@@ -1427,6 +1427,10 @@
         grid-template-columns: 1fr
       }
 
+      .prod .grid .shot {
+        order: 2
+      }
+
       .pyr svg {
         max-width: 320px;
         margin: auto
