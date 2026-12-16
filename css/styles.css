@@ -2657,3 +2657,20 @@ footer.site .cp {
     gap: 32px;
   }
 }
+
+/* ====== JUSTIFIED BODY COPY ====== */
+.hero .lead,
+.story p,
+.card-mv p,
+.prod .lead,
+.note p,
+.vid .head .lead,
+.contact-info p,
+.legal-page p,
+footer.site .f-desc,
+.cookie-banner p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
