@@ -2302,19 +2302,7 @@ footer.site .legal-nav a:hover {
   }
 }
 
-/* ====== VIDEO PLAY BUTTON & CONTACT PAGE ====== */
-.vcard .play {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-}
-
-.vcard .play svg {
-  display: block;
-  margin-left: 3px;
-}
-
+/* ====== CONTACT PAGE ====== */
 .contact-page {
   padding-top: 130px;
   padding-bottom: 100px;
