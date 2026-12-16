@@ -133,9 +133,9 @@ export function renderPage(routeId) {
                     <polygon data-i="0" points="160,12 94,96 226,96" fill="url(#g0)" />
                     <polygon data-i="1" points="88,104 44,180 276,180 232,104" fill="url(#g1)" />
                     <polygon data-i="2" points="38,188 4,258 316,258 282,188" fill="url(#g2)" />
-                    <text x="160" y="68" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2.5">SALIDA</text>
-                    <text x="160" y="148" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2.5">CORAZÓN</text>
-                    <text x="160" y="229" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2.5">FONDO</text>
+                    <text x="160" y="68" text-anchor="middle" fill="#fff" font-size="10.5" letter-spacing="2">SALIDA · 35%</text>
+                    <text x="160" y="148" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2">CORAZÓN · 40%</text>
+                    <text x="160" y="229" text-anchor="middle" fill="#fff" font-size="11" letter-spacing="2">FONDO · 25%</text>
                   </svg>
                   <p class="pyr-hint">Toca o pasa el cursor por cada nivel</p>
                 </div>

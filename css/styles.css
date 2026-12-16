@@ -2417,14 +2417,14 @@ footer.site .legal-nav a:hover {
   }
 
   .note {
-    grid-template-columns: 44px 1fr;
+    grid-template-columns: 64px 1fr;
     gap: 12px;
     padding: 16px;
     border-radius: 16px;
   }
 
   .note .pc {
-    font-size: 1.65rem;
+    font-size: 1.5rem;
   }
 
   .note h4 {
@@ -2571,6 +2571,7 @@ footer.site .legal-nav a:hover {
 }
 
 .note {
+  grid-template-columns: 88px 1fr;
   align-items: center;
 }
 

@@ -22,21 +22,21 @@ export const ROUTES = [
 export const NOTES = [
   {
     i: 0,
-    pct: '01',
+    pct: '35%',
     tag: 'Salida',
     title: 'Frutos rojos frescos',
     desc: 'Un destello jugoso y vibrante de frutos rojos que despierta los sentidos al instante sin empalagar.'
   },
   {
     i: 1,
-    pct: '02',
+    pct: '40%',
     tag: 'Corazón',
     title: 'Jazmín transparente',
     desc: 'Pétalos blancos ligeros y luminosos que aportan elegancia femenina, frescura y equilibrio.'
   },
   {
     i: 2,
-    pct: '03',
+    pct: '25%',
     tag: 'Fondo',
     title: 'Almizcle dulce',
     desc: 'Una estela suave, limpia y envolvente que se funde con tu piel durante horas.'
