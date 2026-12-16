@@ -59,7 +59,7 @@ export function renderFooter() {
 export function renderCookieBanner() {
   return `
     <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies" hidden>
-      <p>Usamos cookies propias para mejorar tu experiencia en Maikeny. Consulta nuestro <a href="/privacidad" data-link="/privacidad">Aviso de Privacidad</a> y <a href="/cookies" data-link="/cookies">Política de Cookies</a>.</p>
+      <p>Usamos cookies para mejorar tu experiencia. Ver <a href="/privacidad" data-link="/privacidad">Privacidad</a> y <a href="/cookies" data-link="/cookies">Cookies</a>.</p>
       <div class="cookie-actions">
         <button class="btn btn-primary" id="acceptCookies">Aceptar</button>
       </div>
