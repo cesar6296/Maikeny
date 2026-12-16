@@ -33,22 +33,22 @@ function initHero() {
 }
 
 function initPyramid() {
-  const polys = [...document.querySelectorAll('#pyr polygon')];
+  const tiers = [...document.querySelectorAll('#pyr .tier')];
   const notes = [...document.querySelectorAll('.note')];
-  if (!polys.length) return;
+  if (!tiers.length) return;
 
   function setNote(i) {
     notes.forEach((n, k) => n.classList.toggle('on', k == i));
-    polys.forEach((pl, k) => {
-      pl.style.opacity = k == i ? 1 : 0.55;
-      pl.style.transform = k == i ? 'scale(1.04)' : 'scale(1)';
-      pl.style.filter = k == i ? 'drop-shadow(0 10px 18px rgba(102, 0, 42, 0.22))' : 'none';
+    tiers.forEach((t, k) => {
+      t.style.opacity = k == i ? 1 : 0.62;
+      t.style.transform = k == i ? 'scale(1.035)' : 'scale(1)';
+      t.style.filter = k == i ? 'drop-shadow(0 10px 18px rgba(102, 0, 42, 0.22))' : 'none';
     });
   }
 
-  polys.forEach(pl => {
-    pl.addEventListener('mouseenter', () => setNote(+pl.dataset.i));
-    pl.addEventListener('click', () => setNote(+pl.dataset.i));
+  tiers.forEach(t => {
+    t.addEventListener('mouseenter', () => setNote(+t.dataset.i));
+    t.addEventListener('click', () => setNote(+t.dataset.i));
   });
   notes.forEach(n => {
     n.addEventListener('mouseenter', () => setNote(+n.dataset.i));

@@ -2392,20 +2392,26 @@ footer.site .legal-nav a:hover {
   }
 
   .seven {
-    gap: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
     margin-top: 26px;
   }
 
   .seven .l {
-    border-radius: 10px;
+    width: calc(25% - 8px);
+    min-width: 68px;
+    aspect-ratio: 1 / 1.05;
+    border-radius: 12px;
   }
 
   .seven .l b {
-    font-size: 1.35rem;
+    font-size: 1.4rem;
   }
 
   .seven .l span {
-    font-size: 0.44rem;
+    font-size: 0.48rem;
     margin-top: 4px;
   }
 
@@ -2554,6 +2560,13 @@ footer.site .legal-nav a:hover {
   align-items: center;
   text-align: center;
   gap: 14px;
+}
+
+#pyr .tier {
+  cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.45s var(--ease), filter 0.35s, opacity 0.35s;
 }
 
 .pyr-cap {
