@@ -42,12 +42,8 @@ export function renderFooter() {
             <nav aria-label="Navegación principal">${navLinks}</nav>
           </div>
           <div class="f-col">
-            <h4>Legal y contacto</h4>
+            <h4>Legal</h4>
             <nav class="legal-nav" aria-label="Información legal">${legalLinks}</nav>
-            <div class="f-contact">
-              <a href="mailto:aleja.za07@gmail.com">aleja.za07@gmail.com</a>
-              <span>Culiacán, Sinaloa, México</span>
-            </div>
           </div>
         </div>
         <p class="cp">© ${new Date().getFullYear()} Maikeny. Todos los derechos reservados.</p>
