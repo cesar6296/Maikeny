@@ -1,6 +1,5 @@
 import { renderNav, renderFooter, renderCookieBanner, renderPage } from './components.js';
 import { createRouter } from './router.js';
-import { initUnbox } from './unbox.js';
 
 let cleanupPage = null;
 
@@ -157,12 +156,10 @@ function mountApp() {
 
     if (route.id === 'inicio') {
       const cleanHero = initHero();
-      const cleanUnbox = initUnbox();
       initPyramid();
       initVideos();
       cleanupPage = () => {
         cleanHero();
-        cleanUnbox();
       };
     }
 

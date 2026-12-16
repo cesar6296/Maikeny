@@ -107,8 +107,8 @@ export function renderPage(routeId) {
                 <h1>El lado fresco de <em>sentirte dulce</em></h1>
                 <p class="lead">Una fragancia femenina, luminosa y equilibrada, pensada para acompañarte con frescura incluso bajo el calor de Culiacán.</p>
                 <div class="cta">
-                  <a class="btn primary" href="#unbox">Descúbrelo en 3D</a>
-                  <a class="btn ghost" href="#producto">Notas olfativas</a>
+                  <a class="btn primary" href="#producto">Notas olfativas</a>
+                  <a class="btn ghost" href="#videos">Ver campaña</a>
                 </div>
               </div>
               <div class="hero-art">
@@ -120,92 +120,6 @@ export function renderPage(routeId) {
               </div>
             </div>
           </header>
-
-          <section id="unbox" aria-label="Animación: abre la caja Maikeny">
-            <div class="pin" id="pin">
-              <div class="glow"></div>
-              <img class="bgflower" src="assets/flower.png" alt="">
-              <div class="petals" id="petals"></div>
-
-              <div class="scaler" id="scaler">
-                <div class="scene">
-                  <div class="world" id="world">
-                    <div class="rig" id="rig">
-                      <div class="face f-bottom"><div class="out"></div><div class="in"></div></div>
-                      <div class="face f-back">
-                        <div class="out">
-                          <div class="pr">
-                            <div class="vert"><img src="assets/logo-wordmark.png" alt=""></div>
-                            <img class="mono" style="position:absolute;left:16px;top:300px;width:34px" src="assets/bottle-logo.png" alt="">
-                            <div class="bar"><div class="bc"></div><div>Lote: MK001<br>Cad: 12/2027</div></div>
-                          </div>
-                        </div>
-                        <div class="in"></div>
-                      </div>
-                      <div class="face f-left">
-                        <div class="out">
-                          <div class="pr">
-                            <div class="nt">
-                              <h4>NOTAS OLFATIVAS</h4>
-                              <p>Frutos rojos frescos.<br>Jazmín transparente.<br>Almizcle dulce.</p>
-                            </div>
-                            <div class="desc">Una esencia delicada y femenina que combina la frescura de los frutos rojos, la suavidad del jazmín y la dulzura del almizcle.</div>
-                            <img class="mono" src="assets/bottle-logo.png" alt="">
-                            <div class="ml">℮ 100 ML</div>
-                          </div>
-                        </div>
-                        <div class="in"></div>
-                      </div>
-                      <div class="face f-right">
-                        <div class="out">
-                          <div class="pr">
-                            <div class="tag" style="margin-top:44px">Tu esencia,<br>tu encanto</div>
-                            <img class="fl" style="width:170px;left:5px;bottom:52px;opacity:.6" src="assets/flower.png" alt="">
-                          </div>
-                        </div>
-                        <div class="in"></div>
-                      </div>
-                      <div class="face f-front">
-                        <div class="out">
-                          <div class="pr">
-                            <img class="wm" src="assets/logo-wordmark.png" alt="Maikeny">
-                            <hr>
-                            <div class="sub">Perfume<br>Fruits &amp; Floral</div>
-                            <div class="ml">100 ML</div>
-                          </div>
-                        </div>
-                        <div class="in"></div>
-                      </div>
-                      <div class="lidpivot" id="lid">
-                        <div class="lidtop">
-                          <div class="mand" id="mand"></div>
-                          <img class="lwm" src="assets/logo-wordmark.png" alt="">
-                        </div>
-                        <div class="lidlip"></div>
-                      </div>
-                    </div>
-                    <div class="bottle" id="bottle">
-                      <div class="bottle-aura" id="bottleAura"></div>
-                      <img src="assets/hero.webp" alt="Frasco Maikeny">
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="caps">
-                <div class="cap" id="c1"><span>01 · Presentación</span><h2>Diseñado para destacar</h2></div>
-                <div class="cap" id="c2"><span>02 · Apertura</span><h2>Descubre su interior</h2></div>
-                <div class="cap" id="c3"><span>03 · Esencia</span><h2>Frutos rojos, jazmín y almizcle</h2></div>
-                <div class="cap fin" id="c4">
-                  <span>04 · Maikeny 100 ml</span>
-                  <h2>Tu esencia, tu encanto</h2>
-                  <a class="btn primary" href="/contacto" data-link="/contacto">Contáctanos</a>
-                </div>
-              </div>
-
-              <div class="prog" id="prog"><i></i></div>
-            </div>
-          </section>
 
           <section class="prod pad" id="producto">
             <div class="wrap">
