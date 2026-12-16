@@ -140,9 +140,31 @@ function mountApp() {
   });
 
   const nav = document.getElementById('nav');
+  const burger = document.getElementById('burger');
+  const links = document.getElementById('links');
+
+  function setMenuOpen(open) {
+    links?.classList.toggle('open', open);
+    burger?.classList.toggle('open', open);
+    burger?.setAttribute('aria-expanded', String(open));
+    burger?.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    document.documentElement.classList.toggle('menu-open', open);
+    document.body.classList.toggle('menu-open', open);
+  }
+
   addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 30), { passive: true });
-  document.getElementById('burger')?.addEventListener('click', () => {
-    document.getElementById('links')?.classList.toggle('open');
+  burger?.addEventListener('click', () => {
+    setMenuOpen(!links?.classList.contains('open'));
+  });
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && links?.classList.contains('open')) {
+      setMenuOpen(false);
+    }
+  });
+  addEventListener('resize', () => {
+    if (innerWidth > 860 && links?.classList.contains('open')) {
+      setMenuOpen(false);
+    }
   });
 
   const main = document.getElementById('app-main');

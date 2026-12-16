@@ -13,7 +13,7 @@ export function renderNav() {
         </a>
         <div class="links" id="links">${linksHtml}</div>
         <div class="nav-r">
-          <button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+          <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
         </div>
       </div>
     </nav>

@@ -32,6 +32,16 @@ export function createRouter(onRouteChange) {
       a.classList.toggle('on', a.dataset.link === route.path);
     });
 
+    document.getElementById('links')?.classList.remove('open');
+    const burgerBtn = document.getElementById('burger');
+    if (burgerBtn) {
+      burgerBtn.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+      burgerBtn.setAttribute('aria-label', 'Abrir menú');
+    }
+    document.documentElement.classList.remove('menu-open');
+    document.body.classList.remove('menu-open');
+
     window.scrollTo({ top: 0, behavior: 'instant' });
     onRouteChange(route);
   }
@@ -41,7 +51,6 @@ export function createRouter(onRouteChange) {
     if (!link) return;
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
-    document.getElementById('links')?.classList.remove('open');
     navigate(link.dataset.link, true);
   });
 
