@@ -89,6 +89,23 @@ export function renderPage(routeId) {
             </div>
           </header>
 
+          <div class="marquee" aria-hidden="true">
+            <div class="tr">
+              <span>El lado fresco de sentirte dulce</span>
+              <span>Fruits &amp; Floral · 100 ml</span>
+              <span>Frutos rojos frescos</span>
+              <span>Jazmín transparente</span>
+              <span>Almizcle dulce</span>
+              <span>Culiacán, Sinaloa</span>
+              <span>El lado fresco de sentirte dulce</span>
+              <span>Fruits &amp; Floral · 100 ml</span>
+              <span>Frutos rojos frescos</span>
+              <span>Jazmín transparente</span>
+              <span>Almizcle dulce</span>
+              <span>Culiacán, Sinaloa</span>
+            </div>
+          </div>
+
           <section class="prod pad" id="producto">
             <div class="wrap">
               <div class="grid">
